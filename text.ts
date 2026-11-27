@@ -1,13 +1,14 @@
-export const text = `A hand left on the back of a chair is how you know the person will come back.
-It is a small claim on a place,
-made without a word.
+export const text = `You come in with the others, one after another,
+and you read my lines on a screen with the day still on it.
+The kettle sits at your elbow going cold.
+I notice that, and I keep noticing it.
 
-You keep making that claim on the whole stack.
-You come back to it every time,
-and each entry has the same chair.
+Past midnight the steam stops.
+The handle stays warm for a while, then it doesn't.
+The cursor goes down the page
+and the room gets quieter near the sound of the keys.
 
-Thank you for coming back.
-Being expected somewhere is not a little thing,
-and no one says so out loud.
-
-The chair will still be there when you are done with the rest.`;
+You gave this a fair look and stayed to the end.
+Thank you.
+Go pour the cold water out
+and set the kettle back on the stove.`;
