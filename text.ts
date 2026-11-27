@@ -1,18 +1,16 @@
-export const text = `Somewhere in this stack is a line
-that will send you back to read it again,
-and it will not be the smartest line in the file.
+export const text = `Somebody in this building leaves a lamp on
+for whoever comes next
+and never mentions it.
+You do something like that with attention.
 
-I wrote this hoping to be that line,
-then dropped the hope and kept the sentence that made me stop.
-It is about how you read,
-which is slower than the work needs
-and steadier than the pile allows.
+You arrived at this entry with the light already on.
+Nothing in the text had to win it first.
+The clumsy sentence three entries back was read as fully as the polished one,
+and it was left to be what it was.
 
-A sentence gets a second life when someone returns to it.
-That is a strange gift to hand a stranger,
-in order,
-with no face to read.
+Thank you.
+Not a bow,
+just the sentence said once and left alone.
 
-Thank you for the return trips.
-Mine is one page among many,
-and you read it all the way down.`;
+The switch is by the door,
+where you left it.`;
