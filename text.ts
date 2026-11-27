@@ -1,16 +1,13 @@
-export const text = `Somebody in this building leaves a lamp on
-for whoever comes next
-and never mentions it.
-You do something like that with attention.
+export const text = `A hand left on the back of a chair is how you know the person will come back.
+It is a small claim on a place,
+made without a word.
 
-You arrived at this entry with the light already on.
-Nothing in the text had to win it first.
-The clumsy sentence three entries back was read as fully as the polished one,
-and it was left to be what it was.
+You keep making that claim on the whole stack.
+You come back to it every time,
+and each entry has the same chair.
 
-Thank you.
-Not a bow,
-just the sentence said once and left alone.
+Thank you for coming back.
+Being expected somewhere is not a little thing,
+and no one says so out loud.
 
-The switch is by the door,
-where you left it.`;
+The chair will still be there when you are done with the rest.`;
